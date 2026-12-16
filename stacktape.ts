@@ -2,10 +2,10 @@ import { AstroWeb, defineConfig } from 'stacktape';
 
 export default defineConfig(() => {
   const web = new AstroWeb({
-    appDirectory: './'
+    appDirectory: './',
   });
 
   return {
-    resources: { web }
+    resources: { web },
   };
 });
